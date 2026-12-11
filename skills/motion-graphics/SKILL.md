@@ -69,6 +69,7 @@ Preview a frame: `open "motion.html?w=1920&h=1080&t=3.2&guides=1"` (guides show 
 - Motion blur only during fast moves; a slow push (scale 1 → 1.04) on held shots; parallax across 2–3 depth layers.
 - One background family, one text colour, one accent. Add grain or gradient noise so flat fills do not band after upload.
 - Copy stays on screen long enough to read twice; key text stays inside the safe zones.
+- **Vertical 9:16 symmetrical balance (Reels/Shorts):** Keep outer frames, progress bars, headers (`x = 60..1020`), and main cards (`x = 72..1008`) symmetrically centered around `x = 540` instead of left-shifting the whole composition; scope right-rail clearance (`x <= 898`) strictly to critical text/CTAs inside `y = 691..1440`.
 - Beats land on sound: a whoosh, hit, or music beat at each change.
 
 ## 5. Render
